@@ -6,6 +6,20 @@ without going through the full Maintenance period editor.
 
 Built for Zabbix **7.0 LTS**.
 
+## Screenshots
+
+Right below "Maintenance" in the Data collection menu:
+
+![Menu entry](screenshots/menu-entry.png)
+
+The page — pick host groups and/or hosts, a duration, and start:
+
+![Start maintenance form](screenshots/form.png)
+
+Once started, the window shows up in the list with an end date and an End button:
+
+![Active maintenance window](screenshots/active-window.png)
+
 ## What it does
 
 - Pick one or more host groups and/or individual hosts (only ones you have
