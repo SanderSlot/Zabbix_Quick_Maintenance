@@ -1,0 +1,19 @@
+{
+	"manifest_version": 2.0,
+	"id": "maintenancetoggle",
+	"type": "module",
+	"name": "Quick maintenance",
+	"namespace": "MaintenanceToggle",
+	"version": "1.0",
+	"author": "Sander Slot",
+	"description": "Adds a page under Data collection to quickly start or end maintenance for host groups and hosts.",
+	"actions": {
+		"maintenancetoggle.list": {
+			"class": "ListPage",
+			"view": "maintenancetoggle.list"
+		},
+		"maintenancetoggle.toggle": {
+			"class": "Toggle"
+		}
+	}
+}
